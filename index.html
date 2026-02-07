@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aviral Portfolio</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Your CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">AJ<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <!-- Theme Toggle Button -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+            <i class="fas fa-moon"></i>
+        </button>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="profile-frame animate-in">
+                <div class="image-placeholder">
+                    <div class="profile-circle">
+                        <img src="profile.jpg" alt="Aviral Jain">
+                    </div>
+                </div>
+            </div>
+            <h1 class="reveal-text">Aviral Jain</h1>
+            <p class="subtitle">AI/ML Engineer & Data Analyst</p>
+            <div class="hero-btns">
+                <a href="mailto:aviraljain905@gmail.com" class="btn primary-btn">
+                    <i class="fa-solid fa-envelope"></i> Hire Me
+                </a>
+                <a href="#projects" class="btn secondary-btn">View Work</a>
+                <!-- Resume Download Button -->
+                <a href="resume.pdf" download class="btn resume-btn">
+                    <i class="fa-solid fa-download"></i> Resume
+                </a>
+            </div>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/aviral-jain-248502286" target="_blank" class="social-link">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="https://github.com/aviraljain12" target="_blank" class="social-link">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="mailto:aviraljain905@gmail.com" class="social-link">
+                    <i class="fa-solid fa-at"></i>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section section">
+        <div class="container">
+            <h2 class="section-title">About <span>Me</span></h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>I'm a visionary B.Tech student specializing in <strong>Artificial Intelligence & Machine Learning</strong> at SRM Institute of Science & Technology. With a solid CGPA of 8.49, I transform complex data into strategic insights.</p>
+                    
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <h3>8.49</h3>
+                            <p>CGPA</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>5+</h3>
+                            <p>Projects</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>2+</h3>
+                            <p>Certificates</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GitHub Stats Card -->
+                <div class="github-stats">
+                    <h3 class="stats-title"><i class="fa-brands fa-github"></i> GitHub Activity</h3>
+                    <div class="stats-container" id="githubStats">
+                        <div class="stat-box">
+                            <i class="fa-solid fa-code-commit"></i>
+                            <div class="stat-content">
+                                <h4 id="totalCommits">...</h4>
+                                <p>Total Commits</p>
+                            </div>
+                        </div>
+                        <div class="stat-box">
+                            <i class="fa-solid fa-folder"></i>
+                            <div class="stat-content">
+                                <h4 id="publicRepos">...</h4>
+                                <p>Public Repos</p>
+                            </div>
+                        </div>
+                        <div class="stat-box">
+                            <i class="fa-solid fa-star"></i>
+                            <div class="stat-content">
+                                <h4 id="totalStars">...</h4>
+                                <p>Total Stars</p>
+                            </div>
+                        </div>
+                        <div class="stat-box">
+                            <i class="fa-solid fa-code-branch"></i>
+                            <div class="stat-content">
+                                <h4 id="followers">...</h4>
+                                <p>Followers</p>
+                            </div>
+                        </div>
+                    </div>
+                    <img src="https://github-readme-stats.vercel.app/api?username=aviraljain12&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=6c5ce7&icon_color=fd79a8&text_color=f5f6fa" alt="GitHub Stats" class="github-card">
+                </div>
+            </div>
+
+            <div class="skills-box">
+                <div class="skill-tag">Python</div>
+                <div class="skill-tag">Java</div>
+                <div class="skill-tag">Flask</div>
+                <div class="skill-tag">Power BI</div>
+                <div class="skill-tag">PostgreSQL</div>
+                <div class="skill-tag">Machine Learning</div>
+                <div class="skill-tag">Data Analytics</div>
+                <div class="skill-tag">Scikit-Learn</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="project-section section">
+        <div class="container">
+            <h2 class="section-title">Creative <span>Portfolio</span></h2>
+            
+            <!-- Project Filters -->
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web App</button>
+                <button class="filter-btn" data-filter="ml">Machine Learning</button>
+                <button class="filter-btn" data-filter="data">Data Viz</button>
+            </div>
+
+            <div class="project-grid">
+                <div class="project-card" data-category="web">
+                    <div class="project-info">
+                        <span class="p-tag">Web App</span>
+                        <h3>SUB-TRACK</h3>
+                        <p>Smart Subscription Management System with automated renewal alerts and PostgreSQL integration.</p>
+                        <div class="tech-stack">
+                            <span class="tech-badge">Flask</span>
+                            <span class="tech-badge">PostgreSQL</span>
+                            <span class="tech-badge">Python</span>
+                        </div>
+                        <div class="p-links">
+                            <a href="https://github.com/aviraljain12" target="_blank">
+                                <i class="fa-brands fa-github"></i> Source
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="ml">
+                    <div class="project-info">
+                        <span class="p-tag">Machine Learning</span>
+                        <h3>Recotrip</h3>
+                        <p>AI-driven tour recommendation engine using K-Means clustering for personalized travel plans.</p>
+                        <div class="tech-stack">
+                            <span class="tech-badge">ML</span>
+                            <span class="tech-badge">K-Means</span>
+                            <span class="tech-badge">Python</span>
+                        </div>
+                        <div class="p-links">
+                            <a href="https://github.com/aviraljain12" target="_blank">
+                                <i class="fa-brands fa-github"></i> Source
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="data">
+                    <div class="project-info">
+                        <span class="p-tag">Data Viz</span>
+                        <h3>Sales Dashboard</h3>
+                        <p>Interactive Power BI visualization boosting reporting efficiency by 40% for stakeholders.</p>
+                        <div class="tech-stack">
+                            <span class="tech-badge">Power BI</span>
+                            <span class="tech-badge">DAX</span>
+                            <span class="tech-badge">Analytics</span>
+                        </div>
+                        <div class="p-links">
+                            <a href="#">
+                                <i class="fa-solid fa-chart-line"></i> Power BI
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section section">
+        <div class="container">
+            <div class="contact-card">
+                <h2>Ready to <span>Connect?</span></h2>
+                <p>Let's build something incredible together.</p>
+                <div class="contact-grid">
+                    <a href="mailto:aviraljain905@gmail.com" class="contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>aviraljain905@gmail.com</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/aviral-jain-248502286" target="_blank" class="contact-item">
+                        <i class="fa-brands fa-linkedin"></i>
+                        <span>LinkedIn Profile</span>
+                    </a>
+                    <a href="tel:+917906156585" class="contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+91 7906156585</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Aviral Jain. Designed with <i class="fa-solid fa-heart"></i> and Purple Essence.</p>
+    </footer>
+
+    <!-- Your JS file -->
+    <script src="script.js"></script>
+</body>
+</html>
